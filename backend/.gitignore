@@ -1,0 +1,17 @@
+/vendor/
+/node_modules/
+/.env
+/.env.backup
+/.env.production
+.phpunit.result.cache
+Homestead.json
+Homestead.yaml
+npm-debug.log
+yarn-error.log
+
+# Generated Laravel files
+/bootstrap/cache/*.php
+/storage/**
+!/storage/**/
+!/storage/**/.gitignore
+/public/uploads/

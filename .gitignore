@@ -1,0 +1,15 @@
+# Dependencies and builds
+**/node_modules/
+**/vendor/
+frontend/build/
+**/coverage/
+# Environment secrets
+**/.env
+**/.env.local
+**/.env.*.local
+!**/.env.example
+# Temporary files
+.codex-tmp/
+*.log
+~$*
+.DS_Store
